@@ -11,4 +11,4 @@ Access the interactive tool directly online via Streamlit Cloud:
 * **Installation & Launch:**
   ```bash
   pip install -r requirements.txt
-  streamlit run app.py
+  streamlit run gemini-code-1796994854879.py
