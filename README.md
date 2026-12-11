@@ -4,7 +4,7 @@
 ## 1. Live Application Link
 Access the interactive tool directly online via Streamlit Cloud:
 * **Live App URL:** [ضع رابط تطبيقك من زر Share هنا]
-* **GitHub Repository:** [ضع رابط مستودع GitHub هنا]
+* **GitHub Repository:** [https://github.com/almqbalysyd64-jpg/EOR-Tool-141746]
 
 ## 2. How to Run Locally (Free Software)
 * **Requirements:** Python 3.9+ with `streamlit`, `numpy`, `pandas`, and `matplotlib`.
