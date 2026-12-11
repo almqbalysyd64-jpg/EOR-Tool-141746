@@ -3,7 +3,7 @@
 
 ## 1. Live Application Link
 Access the interactive tool directly online via Streamlit Cloud:
-* **Live App URL:** [ضع رابط تطبيقك من زر Share هنا]
+* **Live App URL:** [https://eor-tool-141746-aqtyrnmumazvlq3pdlmpmm.streamlit.app/]
 * **GitHub Repository:** [https://github.com/almqbalysyd64-jpg/EOR-Tool-141746]
 
 ## 2. How to Run Locally (Free Software)
